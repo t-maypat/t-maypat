@@ -1,4 +1,4 @@
-# Hey there, I'm Tanmay!  
+# Hey there, I'm Tanmay Patel!  
 
 <p align="center">
  <!--  <a href="https://www.linkedin.com/in/tanmaypatel3/" target="_blank" rel="noopener noreferrer">
